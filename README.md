@@ -4,6 +4,26 @@ Material del workshop de **Platzi Conf CDMX 2026** por Miguel Oceguera ([@mikeoc
 
 Un proyecto React listo para experimentar con Skills y Subagents en Claude Code.
 
+## Prerrequisitos
+
+Antes de empezar, asegúrate de tener instalado:
+
+| Herramienta | Versión mínima | Cómo verificar |
+| ----------- | -------------- | -------------- |
+| **Node.js** | v18+ | `node -v` |
+| **npm** | v9+ | `npm -v` |
+| **Claude Code** | última | `claude --version` |
+
+### Instalar Claude Code
+
+```bash
+npm install -g @anthropic-ai/claude-code
+```
+
+Necesitas una cuenta con acceso a la API de Anthropic (plan Max, Team, o API key). La primera vez que ejecutes `claude`, te pedirá autenticarte.
+
+> **Nota:** Si usas VS Code o JetBrains, también puedes instalar la extensión de Claude Code desde el marketplace de tu IDE.
+
 ## Quick start
 
 ```bash
@@ -12,7 +32,7 @@ cd workshop-platziconf2026-material
 npm install
 ```
 
-Abre Claude Code:
+Abre Claude Code en la raíz del proyecto:
 
 ```bash
 claude
